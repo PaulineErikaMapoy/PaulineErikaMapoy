@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=14b8a6&height=240&section=header&text=Pauline%20Erika%20Mapoy&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Pauline Erika Mapoy banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=14b8a6&height=240&section=header&text=Pauline%20Erika%20Mapoy&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=AI%20and%20Software%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Pauline Erika Mapoy banner"/>
 </div>
 
 <div align="center">
@@ -21,11 +21,12 @@ When I'm not coding, you'll probably find me hosting events, joining competition
 I'm always learning, trying new things, and figuring things out along the way. One project at a time! ✨
 
 - ⌖ **Location** · Manila, Philippines
-- ✦ **Fun fact** · Two-time Hackathon Grand Champion
+- ⌗ **Experience** · Two-time Hackathon Grand Champion
+- ◎ **Education** · President’s Scholar & Dean’s Lister at FEU Tech
 
 ### Featured Projects
 
-- [Bloomora: Web and Mobile E-Commerce Platform with Two-Way Customization for Floral Ordering Using Flux Generative AI Model  for Esting’s Flower International Inc.](https://estings.shop/)
+- [Bloomora: Web and Mobile E-Commerce Platform with Two-Way Customization for Floral Ordering Using Flux Generative AI Model  for Esting’s Flower International Inc.](https://estings.shop/) — Recognized as 1st Runner-Up for Best Capstone Project out of 43 competing groups at TICAP 21, and received nominations for Most Innovative Project and Best Website.
 
 - [Kanto Cakes: Web-Based Japanese Cake Cooking Simulation Game Inspired by Filipino Street Food](https://kanto-cakes.vercel.app/)
 
