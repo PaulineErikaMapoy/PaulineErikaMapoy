@@ -1,70 +1,65 @@
-
-<div align="center">
-
 # Hi there, I'm Pauline Mapoy 👋
 
-### IT Student • AI Engineer • Web & Mobile Application Developer
+### IT Student • Web & Mobile Developer • AI Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/paulinemapoy)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulinemapoyph@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit_My_Website-black?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit_My_Website-black?style=for-the-badge&logo=vercel&logoColor=white)](https://paulinemapoy-portfolio-v2.vercel.app/)
 
 ---
 
-## 👩‍💻 About Me
+## 👩🏻‍💻 About Me
 
-I'm a **4th-year Bachelor of Science in Information Technology student**, specializing in Web and Mobile Applications at **FEU Institute of Technology**.
+I'm a fourth-year **Information Technology student at FEU Institute of Technology**, specializing in Web and Mobile Applications.
 
-I enjoy building applications, exploring artificial intelligence, and turning ideas into functional digital experiences.
+Most of my time goes into building projects, experimenting with new tools, and figuring out how things work. I've worked on web and mobile applications, AI-related projects, and UI/UX design.
 
-- 🚀 **Currently working on:** Personal projects involving web development and interactive applications.
-- 🏆 **Achievements:** Hackathon Grand Champion and multiple capstone project awards.
-- 🎥 **Content Creation:** Produced 70+ technology and financial education videos.
-- 🎤 **Community:** Experienced event host, facilitator, and technology community volunteer.
-- 💼 **Interests:** AI Engineering, Full-Stack Development, Web & Mobile Applications.
+Outside of coding, I also enjoy hosting events, creating content, and getting involved in tech competitions.
+
+- 🎓 President's Scholar and consistent Dean's Lister
+- 💻 Interested in web development, mobile applications, and AI engineering
+- 🏆 Hackathon Grand Champion
+- 🎨 Enjoy working on UI/UX and bringing project ideas to life
+- 🎤 Experienced in event hosting and technology content creation
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Development Tools
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<!-- Add your actual technologies and tools here -->
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projects
 
-- 🌸 **Bloomora by Alyerto** — Capstone project recognized with multiple awards.
-- 🍰 **Kanto Cakes** — Interactive Filipino street-food cooking simulation.
-- 🎄 **TinselTown** — Interactive Christmas tree experience.
+- 🌸 **Bloomora by Alyerto** – An AI-powered flower arrangement and customization platform developed as our capstone project.
+- 🍰 **Kanto Cakes** – A Filipino street-food-inspired cooking simulation game.
+- 🎄 **TinselTown** – An interactive Christmas tree website where friends can personalize ornaments.
 
 ---
 
-## 📊 GitHub Statistics
+## 🏆 Achievements
+
+- SIKAPTala 2026 Hackathon – Grand Champion
+- Technofair and Pitch Presentation 2025 – Grand Champion
+- TICAP 21 – Best Capstone Project, 1st Runner-Up
+- TICAP 21 – Best Booth Exhibit, Champion
+- TICAP 21 – People's Choice, 1st Runner-Up
+
+---
+
+## 📜 Certifications
+
+- PMI Project Management Ready
+- Cisco Networking
+- Cisco Cybersecurity
+- IT Specialist – Python
+
+---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PaulineErikaMapoy&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PaulineErikaMapoy&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! ✨
+### Thanks for stopping by! Feel free to check out my projects. 👋
 
 </div>
