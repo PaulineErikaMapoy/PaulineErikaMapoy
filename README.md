@@ -1,65 +1,70 @@
-# Hi there, I'm Pauline Mapoy 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=14b8a6&height=240&section=header&text=Pauline%20Erika%20Mapoy&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Frontend%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Pauline Erika Mapoy banner"/>
+</div>
 
-### IT Student • Web & Mobile Developer • AI Engineering
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/paulinemapoy)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulinemapoyph@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulinemapoy/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:paulinemapoyph@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://paulinemapoy-portfolio-v2.vercel.app/)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit_My_Website-black?style=for-the-badge&logo=vercel&logoColor=white)](https://paulinemapoy-portfolio-v2.vercel.app/)
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-14b8a6?style=flat-square)
 
----
+</div>
 
-## 👩🏻‍💻 About Me
+### About
 
-I'm a fourth-year **Information Technology student at FEU Institute of Technology**, specializing in Web and Mobile Applications.
+Kamusta! I'm Pauline, but you can call me Pau! 👋 I'm a fourth-year Information Technology student at FEU Institute of Technology, specializing in Web and Mobile Applications.
 
-Most of my time goes into building projects, experimenting with new tools, and figuring out how things work. I've worked on web and mobile applications, AI-related projects, and UI/UX design.
+I enjoy building things, exploring new technologies, and turning random ideas into actual projects. So far, I've had the chance to work on web and mobile applications, AI-powered projects, and UI/UX design.
 
-Outside of coding, I also enjoy hosting events, creating content, and getting involved in tech competitions.
+When I'm not coding, you'll probably find me hosting events, joining competitions, creating content, or getting carried away with another project idea.
 
-- 🎓 President's Scholar and consistent Dean's Lister
-- 💻 Interested in web development, mobile applications, and AI engineering
-- 🏆 Hackathon Grand Champion
-- 🎨 Enjoy working on UI/UX and bringing project ideas to life
-- 🎤 Experienced in event hosting and technology content creation
+I'm always learning, trying new things, and figuring things out along the way. One project at a time! ✨
 
----
+- ⌖ **Location** · Manila, Philippines
+- ✦ **Fun fact** · Two-time Hackathon Grand Champion
 
-## 🛠️ Tech Stack & Tools
+### Featured Projects
 
-<!-- Add your actual technologies and tools here -->
+- [Bloomora: Web and Mobile E-Commerce Platform with Two-Way Customization for Floral Ordering Using Flux Generative AI Model  for Esting’s Flower International Inc.](https://estings.shop/)
 
----
+- [Kanto Cakes: Web-Based Japanese Cake Cooking Simulation Game Inspired by Filipino Street Food](https://kanto-cakes.vercel.app/)
 
-## 📂 Projects
+- [TinselTown: Interactive 3D Christmas Tree Customization and Collaborative Ornament-Sharing Experience](https://tinsel-town.vercel.app/)
 
-- 🌸 **Bloomora by Alyerto** – An AI-powered flower arrangement and customization platform developed as our capstone project.
-- 🍰 **Kanto Cakes** – A Filipino street-food-inspired cooking simulation game.
-- 🎄 **TinselTown** – An interactive Christmas tree website where friends can personalize ornaments.
+- [agapAI: AI-Assisted Anti-Bullying Reporting and Student Support Platform with Real-Time SOS Alerts and Predictive Pattern Monitoring](https://agap-ai-woad.vercel.app/)
 
----
+### Stack
 
-## 🏆 Achievements
+**Languages**
 
-- SIKAPTala 2026 Hackathon – Grand Champion
-- Technofair and Pitch Presentation 2025 – Grand Champion
-- TICAP 21 – Best Capstone Project, 1st Runner-Up
-- TICAP 21 – Best Booth Exhibit, Champion
-- TICAP 21 – People's Choice, 1st Runner-Up
+<img src="https://skillicons.dev/icons?i=html,css,kotlin,cpp,java,js,python,rust,php&theme=dark" alt="Languages"/>
 
----
+**Frontend**
 
-## 📜 Certifications
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,vue,bootstrap,flutter&theme=dark" alt="Frontend"/>
 
-- PMI Project Management Ready
-- Cisco Networking
-- Cisco Cybersecurity
-- IT Specialist – Python
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="Backend & Databases"/>
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=vercel,git,figma,vscode&theme=dark" alt="DevOps & Cloud"/>
+
+**AI / ML**
+
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="AI / ML"/>
+
+### Languages
+- 🌐 **Filipino** · ![Native](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
+- 🇬🇧 **English** · ![Advanced](https://img.shields.io/badge/-Advanced-66bb6a?style=flat-square)
 
 ---
 
 <div align="center">
 
-### Thanks for stopping by! Feel free to check out my projects. 👋
+<sub>Made with <a href="https://lebedevnet.github.io/ReadmeForge/">ReadmeForge</a> · <a href="https://github.com/PaulineErikaMapoy">github.com/PaulineErikaMapoy</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=14b8a6&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
